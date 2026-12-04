@@ -1,0 +1,6 @@
+{
+  "name": "RancangPrompt — Studio Prompt Aplikasi",
+  "description": "Studio perancang prompt aplikasi cerdas yang mengubah ide sederhana menjadi prompt arsitektur siap pakai untuk AI builder.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
